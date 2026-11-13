@@ -1,4 +1,4 @@
-# Interface credits and licenses
+# Third-party credits and licenses
 
 GradeFlow includes open-source components from the following projects. Their license notices are included in `LICENSES/` and in the static distribution.
 
