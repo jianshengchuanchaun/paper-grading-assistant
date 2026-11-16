@@ -28,6 +28,8 @@ Upload a student's paper, apply your own rubric, review the suggested marks alon
 
 ## Quick start
 
+On Windows, use `启动中文版.cmd` in the repository root to start the local server and open the Chinese interface at `http://localhost:4173/zh/`. See the [local-use guide](本地使用说明.md). Build the source first on a fresh checkout as described below.
+
 Requires **Node.js 22.13+** (Node.js 24 recommended).
 
 ```sh
