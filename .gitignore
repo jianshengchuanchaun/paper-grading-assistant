@@ -13,3 +13,12 @@ test-results/
 docs/original-v1.html
 README.txt
 sample-exam.jpg
+
+# Local demonstration / recording materials are not part of the software release.
+docs/demo-materials/
+docs/BILIBILI_SCRIPT*
+docs/DEMO_GUIDE*
+docs/RECORDING_KIT*
+docs/*.png
+docs/*.jpg
+docs/*.pdf
